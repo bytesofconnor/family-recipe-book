@@ -20,7 +20,7 @@
   },
   "dependencies": {
     "@auth/core": "^0.41.1",
-    "@convex-dev/auth": "^0.0.98",
+    "@convex-dev/auth": "^0.0.100",
     "@radix-ui/react-label": "^2.1.19",
     "ai": "^7.1.1",
     "class-variance-authority": "^0.7.1",
